@@ -12,6 +12,10 @@ dependencies = [
     "langchain >= 1.2.10",
     "python-dotenv >= 1.0.0",
     "langchain-groq >= 1.1.2",
+    "langchain-tavily == 0.2.13",
+    "tavily-python == 0.7.12",
+    "pydantic >= 2.12.5",
+    "langchain_classic >= 1.0.1"
 ]
 
 [tool.ruff]
